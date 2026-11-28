@@ -3,7 +3,7 @@
   "visible_sites": [
     "https://ai.strategichorizon.net/"
   ],
-  "period": "2026-10-26 to 2026-11-22",
+  "period": "2026-10-29 to 2026-11-25",
   "totals": {
     "clicks": 0,
     "impressions": 0,
@@ -34,7 +34,7 @@
   ],
   "inspection_counts": {
     "Crawled - currently not indexed": 15,
-    "URL is unknown to Google": 32
+    "URL is unknown to Google": 35
   },
   "indexed_count": 0,
   "inspections": [
@@ -159,6 +159,18 @@
       "indexing": "INDEXING_ALLOWED"
     },
     {
+      "url": "https://ai.strategichorizon.net/ai-trends-2027",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "last_crawl": null,
+      "google_canonical": null,
+      "user_canonical": null,
+      "sitemaps": [],
+      "page_fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "indexing": "INDEXING_STATE_UNSPECIFIED"
+    },
+    {
       "url": "https://ai.strategichorizon.net/aixplainer",
       "verdict": "NEUTRAL",
       "coverage": "URL is unknown to Google",
@@ -256,6 +268,18 @@
     },
     {
       "url": "https://ai.strategichorizon.net/cxo-registration",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "last_crawl": null,
+      "google_canonical": null,
+      "user_canonical": null,
+      "sitemaps": [],
+      "page_fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "indexing": "INDEXING_STATE_UNSPECIFIED"
+    },
+    {
+      "url": "https://ai.strategichorizon.net/eavi",
       "verdict": "NEUTRAL",
       "coverage": "URL is unknown to Google",
       "last_crawl": null,
@@ -469,6 +493,18 @@
       "page_fetch": "SUCCESSFUL",
       "robots": "ALLOWED",
       "indexing": "INDEXING_ALLOWED"
+    },
+    {
+      "url": "https://ai.strategichorizon.net/pov-nvidia-reversal",
+      "verdict": "NEUTRAL",
+      "coverage": "URL is unknown to Google",
+      "last_crawl": null,
+      "google_canonical": null,
+      "user_canonical": null,
+      "sitemaps": [],
+      "page_fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
+      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
+      "indexing": "INDEXING_STATE_UNSPECIFIED"
     },
     {
       "url": "https://ai.strategichorizon.net/privacy-policy",
