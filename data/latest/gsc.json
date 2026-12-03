@@ -3,7 +3,7 @@
   "visible_sites": [
     "https://ai.strategichorizon.net/"
   ],
-  "period": "2026-10-29 to 2026-11-25",
+  "period": "2026-11-03 to 2026-11-30",
   "totals": {
     "clicks": 0,
     "impressions": 0,
@@ -16,25 +16,25 @@
   "sitemaps": [
     {
       "path": "https://ai.strategichorizon.net/sitemap.xml",
-      "lastSubmitted": "2026-11-17T17:03:39.583Z",
+      "lastSubmitted": "2026-12-02T05:03:39.730Z",
       "isPending": false,
       "isSitemapsIndex": false,
       "type": "sitemap",
-      "lastDownloaded": "2026-11-17T17:03:40.735Z",
+      "lastDownloaded": "2026-12-02T05:03:41.089Z",
       "warnings": "0",
       "errors": "0",
       "contents": [
         {
           "type": "web",
-          "submitted": "44",
+          "submitted": "50",
           "indexed": "0"
         }
       ]
     }
   ],
   "inspection_counts": {
-    "Crawled - currently not indexed": 15,
-    "URL is unknown to Google": 35
+    "Crawled - currently not indexed": 16,
+    "URL is unknown to Google": 34
   },
   "indexed_count": 0,
   "inspections": [
@@ -161,14 +161,14 @@
     {
       "url": "https://ai.strategichorizon.net/ai-trends-2027",
       "verdict": "NEUTRAL",
-      "coverage": "URL is unknown to Google",
-      "last_crawl": null,
-      "google_canonical": null,
-      "user_canonical": null,
+      "coverage": "Crawled - currently not indexed",
+      "last_crawl": "2026-12-02T05:15:32Z",
+      "google_canonical": "https://ai.strategichorizon.net/ai-trends-2027",
+      "user_canonical": "https://ai.strategichorizon.net/ai-trends-2027",
       "sitemaps": [],
-      "page_fetch": "PAGE_FETCH_STATE_UNSPECIFIED",
-      "robots": "ROBOTS_TXT_STATE_UNSPECIFIED",
-      "indexing": "INDEXING_STATE_UNSPECIFIED"
+      "page_fetch": "SUCCESSFUL",
+      "robots": "ALLOWED",
+      "indexing": "INDEXING_ALLOWED"
     },
     {
       "url": "https://ai.strategichorizon.net/aixplainer",
