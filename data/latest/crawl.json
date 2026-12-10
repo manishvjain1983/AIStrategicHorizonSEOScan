@@ -1,6 +1,6 @@
 {
   "summary": {
-    "date": "2026-12-05",
+    "date": "2026-12-10",
     "sitemap_count": 50,
     "pages_crawled": 59,
     "noindex_pages": [
@@ -31,50 +31,50 @@
       "20-Point AI Strategy Review | Strategic Horizon Research",
       "AI Advisory and Fractional CAIO | Strategic Horizon Research",
       "AI Assessments | Strategic Horizon Research",
+      "AI Investment Decision Framework | Strategic Horizon Research",
       "AI Is Creating a New Insurance Blind Spot for Enterprises",
       "AI Journey Flow | Strategic Horizon Research",
       "AI Model Insights: Choose, Compare and Cost AI Models",
       "AI Strategy to Execution | Strategic Horizon Research",
-      "AI Tokenomics and Token Cost Control | Strategic Horizon Research",
-      "AI Tools for Transformation Leaders | Strategic Horizon Research",
+      "AI Transformation Survey | Strategic Horizon Research",
       "AI Trends 2027\u20132029 | Strategic Horizon Research",
       "AI Value Chain Explorer | Strategic Horizon Research",
       "AI Value Chain | Strategic Horizon Research",
       "AI Value Gap Diagnostic | Strategic Horizon Research",
       "AIXplainer: Short Videos on Enterprise AI",
-      "About Our AI Research and Advisory | Strategic Horizon Research",
-      "Analyst Notes on Enterprise AI News | Strategic Horizon Research",
+      "About Manish Jain | Strategic Horizon Research",
+      "Analyst Notes on AI News | Strategic Horizon Research",
       "Anthrifly: Will AI Recommend Your Business?",
-      "AssessAIQ: Measure Your AI Quotient | Strategic Horizon Research",
+      "AssessAIQ: AI Quotient Test | Strategic Horizon Research",
       "Boards Need AI Judgment, Not AI Expertise",
       "CAIO First 100 Days | Strategic Horizon Research",
-      "CXO Feedback on Our AI Advisory Work | Strategic Horizon Research",
+      "CXO Feedback on Our Advisory | Strategic Horizon Research",
       "Caliper Lab: Measuring AI Capability and Business Risk",
       "Citation Policy | Strategic Horizon Research",
       "Contact Us About AI Advisory | Strategic Horizon Research",
-      "Enterprise AI Transformation Survey | Strategic Horizon Research",
-      "Enterprise AI Value Index (EAVI) | Strategic Horizon Research",
-      "FDE: Solution to AI Deployment Gap | Strategic Horizon Research",
+      "EAVI: Enterprise AI Value Index | Strategic Horizon Research",
+      "Enterprise AI Tokenomics | Strategic Horizon Research",
+      "Forward Deployed Engineers | Strategic Horizon Research",
       "Google's Six New AI Products Compared",
       "Governing AI Authority | Strategic Horizon Research",
       "Horizon Exchange | Strategic Horizon Research",
-      "How CIOs should assess Nvidia\u2019s reversal and their residual risk?",
       "Human+AI Operating Model | Strategic Horizon Research",
       "Independent Experts | Strategic Horizon Research",
       "Is the AI Model Layer Actually Commoditizing?",
-      "Membership and Access to AI Research | Strategic Horizon Research",
+      "Membership and AI Research | Strategic Horizon Research",
       "Monthly AI Briefings | Strategic Horizon Research",
+      "Nvidia\u2019s Reversal and CIO Risk | Strategic Horizon Research",
       "Our Research Methodology | Strategic Horizon Research",
       "Points of View on Enterprise AI | Strategic Horizon Research",
       "Privacy Policy | Strategic Horizon Research",
       "Register: CXO Micro-Workshop on Institutionalizing AI Value",
       "Rethink AI Cost Management | Strategic Horizon Research",
-      "Strategic Horizon Research | AI strategy research and advisory",
+      "Strategic Horizon Research | AI Strategy and Advisory",
       "Strategic Resources | Strategic Horizon Research",
       "Terms & Conditions | Strategic Horizon Research",
-      "The AI Investment Decision Framework | Strategic Horizon Research",
       "The AI Value Framework | Strategic Horizon Research",
       "The Peak of the AI Economy? | Strategic Horizon Research",
+      "Tools for AI Transformation | Strategic Horizon Research",
       "Updrav and the Voice AI Ecosystem",
       "Website Terms of Use | Strategic Horizon Research",
       "llmPolicyHub: An Enterprise AI Control Plane"
@@ -89,13 +89,13 @@
       "status": 200,
       "final_url": "",
       "redirect_chain": [],
-      "title": "Strategic Horizon Research | AI strategy research and advisory",
+      "title": "Strategic Horizon Research | AI Strategy and Advisory",
       "description_len": 155,
       "canonical": "https://ai.strategichorizon.net/",
       "robots_meta": "index, follow",
       "noindex": false,
       "h1_count": 1,
-      "raw_html_words": 625,
+      "raw_html_words": 624,
       "schema_count": 2,
       "images": 12,
       "images_no_alt": 0,
@@ -147,7 +147,7 @@
       ],
       "thin": false,
       "in_sitemap": true,
-      "lastmod": "2026-11-28"
+      "lastmod": "2026-12-06"
     },
     "https://ai.strategichorizon.net/about": {
       "url": "https://ai.strategichorizon.net/about",
@@ -155,13 +155,13 @@
       "status": 200,
       "final_url": "",
       "redirect_chain": [],
-      "title": "About Our AI Research and Advisory | Strategic Horizon Research",
+      "title": "About Manish Jain | Strategic Horizon Research",
       "description_len": 151,
       "canonical": "https://ai.strategichorizon.net/about",
       "robots_meta": "index, follow",
       "noindex": false,
       "h1_count": 1,
-      "raw_html_words": 554,
+      "raw_html_words": 551,
       "schema_count": 2,
       "images": 3,
       "images_no_alt": 0,
@@ -205,7 +205,7 @@
       ],
       "thin": false,
       "in_sitemap": true,
-      "lastmod": "2026-12-01"
+      "lastmod": "2026-12-06"
     },
     "https://ai.strategichorizon.net/ai-briefings": {
       "url": "https://ai.strategichorizon.net/ai-briefings",
@@ -219,9 +219,9 @@
       "robots_meta": "index, follow",
       "noindex": false,
       "h1_count": 1,
-      "raw_html_words": 1489,
+      "raw_html_words": 1545,
       "schema_count": 1,
-      "images": 3,
+      "images": 2,
       "images_no_alt": 0,
       "internal_links": [
         "https://ai.strategichorizon.net/",
@@ -262,7 +262,7 @@
       ],
       "thin": false,
       "in_sitemap": true,
-      "lastmod": "2026-12-01"
+      "lastmod": "2026-12-06"
     },
     "https://ai.strategichorizon.net/ai-cost-management": {
       "url": "https://ai.strategichorizon.net/ai-cost-management",
@@ -393,7 +393,7 @@
       "raw_html_words": 213,
       "schema_count": 1,
       "images": 3,
-      "images_no_alt": 1,
+      "images_no_alt": 0,
       "internal_links": [
         "https://ai.strategichorizon.net/",
         "https://ai.strategichorizon.net/about",
@@ -433,7 +433,7 @@
       ],
       "thin": false,
       "in_sitemap": true,
-      "lastmod": "2026-12-01"
+      "lastmod": "2026-12-06"
     },
     "https://ai.strategichorizon.net/ai-model-insights": {
       "url": "https://ai.strategichorizon.net/ai-model-insights",
@@ -619,13 +619,13 @@
       "status": 200,
       "final_url": "",
       "redirect_chain": [],
-      "title": "AI Tokenomics and Token Cost Control | Strategic Horizon Research",
+      "title": "Enterprise AI Tokenomics | Strategic Horizon Research",
       "description_len": 151,
       "canonical": "https://ai.strategichorizon.net/ai-tokenomics",
       "robots_meta": "index, follow",
       "noindex": false,
       "h1_count": 1,
-      "raw_html_words": 907,
+      "raw_html_words": 904,
       "schema_count": 2,
       "images": 6,
       "images_no_alt": 0,
@@ -668,7 +668,7 @@
       ],
       "thin": false,
       "in_sitemap": true,
-      "lastmod": "2026-12-01"
+      "lastmod": "2026-12-06"
     },
     "https://ai.strategichorizon.net/ai-trends-2027": {
       "url": "https://ai.strategichorizon.net/ai-trends-2027",
@@ -791,13 +791,13 @@
       "status": 200,
       "final_url": "",
       "redirect_chain": [],
-      "title": "Analyst Notes on Enterprise AI News | Strategic Horizon Research",
+      "title": "Analyst Notes on AI News | Strategic Horizon Research",
       "description_len": 137,
       "canonical": "https://ai.strategichorizon.net/analyst-notes",
       "robots_meta": "index, follow",
       "noindex": false,
       "h1_count": 1,
-      "raw_html_words": 246,
+      "raw_html_words": 245,
       "schema_count": 1,
       "images": 2,
       "images_no_alt": 0,
@@ -840,7 +840,7 @@
       ],
       "thin": false,
       "in_sitemap": true,
-      "lastmod": "2026-11-28"
+      "lastmod": "2026-12-06"
     },
     "https://ai.strategichorizon.net/assessaiq": {
       "url": "https://ai.strategichorizon.net/assessaiq",
@@ -848,13 +848,13 @@
       "status": 200,
       "final_url": "",
       "redirect_chain": [],
-      "title": "AssessAIQ: Measure Your AI Quotient | Strategic Horizon Research",
+      "title": "AssessAIQ: AI Quotient Test | Strategic Horizon Research",
       "description_len": 151,
       "canonical": "https://ai.strategichorizon.net/assessaiq",
       "robots_meta": "index, follow",
       "noindex": false,
       "h1_count": 1,
-      "raw_html_words": 425,
+      "raw_html_words": 424,
       "schema_count": 1,
       "images": 4,
       "images_no_alt": 0,
@@ -897,7 +897,7 @@
       ],
       "thin": false,
       "in_sitemap": true,
-      "lastmod": "2026-11-12"
+      "lastmod": "2026-12-06"
     },
     "https://ai.strategichorizon.net/assessments": {
       "url": "https://ai.strategichorizon.net/assessments",
@@ -1079,7 +1079,7 @@
       "final_url": "",
       "redirect_chain": [],
       "title": "Citation Policy | Strategic Horizon Research",
-      "description_len": 90,
+      "description_len": 171,
       "canonical": "https://ai.strategichorizon.net/citation-policy",
       "robots_meta": "index, follow",
       "noindex": false,
@@ -1127,7 +1127,7 @@
       ],
       "thin": false,
       "in_sitemap": true,
-      "lastmod": "2026-10-28"
+      "lastmod": "2026-12-06"
     },
     "https://ai.strategichorizon.net/contact": {
       "url": "https://ai.strategichorizon.net/contact",
@@ -1250,7 +1250,7 @@
       "status": 200,
       "final_url": "",
       "redirect_chain": [],
-      "title": "Enterprise AI Value Index (EAVI) | Strategic Horizon Research",
+      "title": "EAVI: Enterprise AI Value Index | Strategic Horizon Research",
       "description_len": 130,
       "canonical": "https://ai.strategichorizon.net/eavi",
       "robots_meta": "index, follow",
@@ -1299,7 +1299,7 @@
       ],
       "thin": false,
       "in_sitemap": true,
-      "lastmod": "2026-11-28"
+      "lastmod": "2026-12-06"
     },
     "https://ai.strategichorizon.net/fwa-value": {
       "url": "https://ai.strategichorizon.net/fwa-value",
@@ -1365,13 +1365,13 @@
       "status": 200,
       "final_url": "",
       "redirect_chain": [],
-      "title": "The AI Investment Decision Framework | Strategic Horizon Research",
+      "title": "AI Investment Decision Framework | Strategic Horizon Research",
       "description_len": 134,
       "canonical": "https://ai.strategichorizon.net/fwb-investment",
       "robots_meta": "index, follow",
       "noindex": false,
       "h1_count": 1,
-      "raw_html_words": 701,
+      "raw_html_words": 700,
       "schema_count": 1,
       "images": 6,
       "images_no_alt": 0,
@@ -1414,7 +1414,7 @@
       ],
       "thin": false,
       "in_sitemap": true,
-      "lastmod": "2026-11-20"
+      "lastmod": "2026-12-06"
     },
     "https://ai.strategichorizon.net/horizon-exchange": {
       "url": "https://ai.strategichorizon.net/horizon-exchange",
@@ -1842,13 +1842,13 @@
       "status": 200,
       "final_url": "",
       "redirect_chain": [],
-      "title": "Membership and Access to AI Research | Strategic Horizon Research",
+      "title": "Membership and AI Research | Strategic Horizon Research",
       "description_len": 149,
       "canonical": "https://ai.strategichorizon.net/membership",
       "robots_meta": "index, follow",
       "noindex": false,
       "h1_count": 1,
-      "raw_html_words": 411,
+      "raw_html_words": 409,
       "schema_count": 1,
       "images": 2,
       "images_no_alt": 0,
@@ -1891,7 +1891,7 @@
       ],
       "thin": false,
       "in_sitemap": true,
-      "lastmod": "2026-11-30"
+      "lastmod": "2026-12-06"
     },
     "https://ai.strategichorizon.net/pov": {
       "url": "https://ai.strategichorizon.net/pov",
@@ -2137,13 +2137,13 @@
       "status": 200,
       "final_url": "",
       "redirect_chain": [],
-      "title": "FDE: Solution to AI Deployment Gap | Strategic Horizon Research",
+      "title": "Forward Deployed Engineers | Strategic Horizon Research",
       "description_len": 125,
       "canonical": "https://ai.strategichorizon.net/pov-fde",
       "robots_meta": "index, follow",
       "noindex": false,
       "h1_count": 1,
-      "raw_html_words": 2101,
+      "raw_html_words": 2098,
       "schema_count": 1,
       "images": 5,
       "images_no_alt": 0,
@@ -2187,7 +2187,7 @@
       ],
       "thin": false,
       "in_sitemap": true,
-      "lastmod": "2026-11-20"
+      "lastmod": "2026-12-06"
     },
     "https://ai.strategichorizon.net/pov-gemini": {
       "url": "https://ai.strategichorizon.net/pov-gemini",
@@ -2312,13 +2312,13 @@
       "status": 200,
       "final_url": "",
       "redirect_chain": [],
-      "title": "How CIOs should assess Nvidia\u2019s reversal and their residual risk?",
+      "title": "Nvidia\u2019s Reversal and CIO Risk | Strategic Horizon Research",
       "description_len": 148,
       "canonical": "https://ai.strategichorizon.net/pov-nvidia-reversal",
       "robots_meta": "index, follow",
       "noindex": false,
       "h1_count": 1,
-      "raw_html_words": 1579,
+      "raw_html_words": 1578,
       "schema_count": 1,
       "images": 6,
       "images_no_alt": 0,
@@ -2361,7 +2361,7 @@
       ],
       "thin": false,
       "in_sitemap": true,
-      "lastmod": "2026-11-28"
+      "lastmod": "2026-12-06"
     },
     "https://ai.strategichorizon.net/privacy-policy": {
       "url": "https://ai.strategichorizon.net/privacy-policy",
@@ -2370,7 +2370,7 @@
       "final_url": "",
       "redirect_chain": [],
       "title": "Privacy Policy | Strategic Horizon Research",
-      "description_len": 91,
+      "description_len": 162,
       "canonical": "https://ai.strategichorizon.net/privacy-policy",
       "robots_meta": "index, follow",
       "noindex": false,
@@ -2418,7 +2418,7 @@
       ],
       "thin": false,
       "in_sitemap": true,
-      "lastmod": "2026-12-03"
+      "lastmod": "2026-12-06"
     },
     "https://ai.strategichorizon.net/research-methodology": {
       "url": "https://ai.strategichorizon.net/research-methodology",
@@ -2540,13 +2540,13 @@
       "status": 200,
       "final_url": "",
       "redirect_chain": [],
-      "title": "Enterprise AI Transformation Survey | Strategic Horizon Research",
+      "title": "AI Transformation Survey | Strategic Horizon Research",
       "description_len": 115,
       "canonical": "https://ai.strategichorizon.net/survey",
       "robots_meta": "index, follow",
       "noindex": false,
       "h1_count": 1,
-      "raw_html_words": 250,
+      "raw_html_words": 249,
       "schema_count": 1,
       "images": 2,
       "images_no_alt": 0,
@@ -2589,7 +2589,7 @@
       ],
       "thin": false,
       "in_sitemap": true,
-      "lastmod": "2026-11-10"
+      "lastmod": "2026-12-06"
     },
     "https://ai.strategichorizon.net/terms-and-conditions": {
       "url": "https://ai.strategichorizon.net/terms-and-conditions",
@@ -2711,13 +2711,13 @@
       "status": 200,
       "final_url": "",
       "redirect_chain": [],
-      "title": "CXO Feedback on Our AI Advisory Work | Strategic Horizon Research",
+      "title": "CXO Feedback on Our Advisory | Strategic Horizon Research",
       "description_len": 160,
       "canonical": "https://ai.strategichorizon.net/testimonials",
       "robots_meta": "index, follow",
       "noindex": false,
       "h1_count": 1,
-      "raw_html_words": 201,
+      "raw_html_words": 199,
       "schema_count": 1,
       "images": 2,
       "images_no_alt": 0,
@@ -2760,7 +2760,7 @@
       ],
       "thin": false,
       "in_sitemap": true,
-      "lastmod": "2026-11-11"
+      "lastmod": "2026-12-06"
     },
     "https://ai.strategichorizon.net/tools": {
       "url": "https://ai.strategichorizon.net/tools",
@@ -2768,13 +2768,13 @@
       "status": 200,
       "final_url": "",
       "redirect_chain": [],
-      "title": "AI Tools for Transformation Leaders | Strategic Horizon Research",
+      "title": "Tools for AI Transformation | Strategic Horizon Research",
       "description_len": 144,
       "canonical": "https://ai.strategichorizon.net/tools",
       "robots_meta": "index, follow",
       "noindex": false,
       "h1_count": 1,
-      "raw_html_words": 216,
+      "raw_html_words": 215,
       "schema_count": 1,
       "images": 2,
       "images_no_alt": 0,
@@ -2817,7 +2817,7 @@
       ],
       "thin": false,
       "in_sitemap": true,
-      "lastmod": "2026-11-10"
+      "lastmod": "2026-12-06"
     },
     "https://ai.strategichorizon.net/value-chain": {
       "url": "https://ai.strategichorizon.net/value-chain",

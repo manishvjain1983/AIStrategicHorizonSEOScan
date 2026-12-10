@@ -3,7 +3,7 @@
   "visible_sites": [
     "https://ai.strategichorizon.net/"
   ],
-  "period": "2026-11-05 to 2026-12-02",
+  "period": "2026-11-10 to 2026-12-07",
   "totals": {
     "clicks": 0,
     "impressions": 0,
@@ -54,7 +54,7 @@
       "url": "https://ai.strategichorizon.net/about",
       "verdict": "NEUTRAL",
       "coverage": "Crawled - currently not indexed",
-      "last_crawl": "2026-10-28T20:37:29Z",
+      "last_crawl": "2026-12-06T04:51:54Z",
       "google_canonical": "https://ai.strategichorizon.net/about",
       "user_canonical": "https://ai.strategichorizon.net/about",
       "sitemaps": [],
@@ -186,7 +186,7 @@
       "url": "https://ai.strategichorizon.net/analyst-notes",
       "verdict": "NEUTRAL",
       "coverage": "Crawled - currently not indexed",
-      "last_crawl": "2026-11-12T21:46:38Z",
+      "last_crawl": "2026-12-06T04:49:41Z",
       "google_canonical": "https://ai.strategichorizon.net/analyst-notes",
       "user_canonical": "https://ai.strategichorizon.net/analyst-notes",
       "sitemaps": [],
