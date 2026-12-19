@@ -1,4 +1,4 @@
-# SEO scan data, 2026-12-16
+# SEO scan data, 2026-12-19
 
 ## Crawl
 - Sitemap URLs: 48; pages crawled: 100
@@ -15,7 +15,7 @@
 - llms.txt present: True
 
 ## Search Console
-- Property: https://ai.strategichorizon.net/; period: 2026-11-16 to 2026-12-13
+- Property: https://ai.strategichorizon.net/; period: 2026-11-19 to 2026-12-16
 - Clicks: 0; impressions: 0
 - Indexed (of 48 inspected): 0
 - Coverage states: {'error': 48}
