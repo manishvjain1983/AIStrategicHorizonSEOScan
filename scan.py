@@ -23,7 +23,7 @@ from urllib.parse import urljoin, urlparse
 import requests
 from bs4 import BeautifulSoup
 
-BASE = "https://ai.strategichorizon.net"
+BASE = "https://strategichorizon.net"
 HOST = urlparse(BASE).netloc
 UA = "Mozilla/5.0 (compatible; SHR-SEO-Scan/1.0; +https://ai.strategichorizon.net)"
 TIMEOUT = 30
