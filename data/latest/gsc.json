@@ -1,38 +1,11 @@
 {
-  "site": "https://ai.strategichorizon.net/",
+  "site": "https://strategichorizon.net/",
   "visible_sites": [
-    "https://strategichorizon.net/",
-    "https://ai.strategichorizon.net/"
+    "https://ai.strategichorizon.net/",
+    "https://strategichorizon.net/"
   ],
-  "period": "2026-11-19 to 2026-12-16",
-  "totals": {
-    "clicks": 0,
-    "impressions": 0,
-    "ctr": 0,
-    "position": 0
-  },
-  "top_queries": [],
-  "top_pages": [],
-  "quick_wins": [],
-  "sitemaps": [
-    {
-      "path": "https://ai.strategichorizon.net/sitemap.xml",
-      "lastSubmitted": "2026-12-02T05:03:39.730Z",
-      "isPending": false,
-      "isSitemapsIndex": false,
-      "type": "sitemap",
-      "lastDownloaded": "2026-12-02T05:03:41.089Z",
-      "warnings": "0",
-      "errors": "0",
-      "contents": [
-        {
-          "type": "web",
-          "submitted": "50",
-          "indexed": "0"
-        }
-      ]
-    }
-  ],
+  "performance_error": "<HttpError 403 when requesting https://searchconsole.googleapis.com/webmasters/v3/sites/https%3A%2F%2Fstrategichorizon.net%2F/searchAnalytics/query?alt=json returned \"User does not have sufficient permission for site 'https://strategichorizon.net/'. See also: https://support.google.com/webmasters/answer/2451999.\". Details: \"[{'message': \"User does not have sufficient permission for site 'https://strategichorizon.net/'. See also: https://support.google.com/webmasters/answer/2451999.\", 'domain': 'global', 'reason': 'forbidden'}]\">",
+  "sitemaps_error": "<HttpError 403 when requesting https://searchconsole.googleapis.com/webmasters/v3/sites/https%3A%2F%2Fstrategichorizon.net%2F/sitemaps?alt=json returned \"User does not have sufficient permission for site 'https://strategichorizon.net/'. See also: https://support.google.com/webmasters/answer/2451999.\". Details: \"[{'message': \"User does not have sufficient permission for site 'https://strategichorizon.net/'. See also: https://support.google.com/webmasters/answer/2451999.\", 'domain': 'global', 'reason': 'forbidden'}]\">",
   "inspection_counts": {
     "error": 48
   },
