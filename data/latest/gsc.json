@@ -1,13 +1,13 @@
 {
-  "site": "https://strategichorizon.net/",
+  "site": "sc-domain:strategichorizon.net",
   "visible_sites": [
-    "https://ai.strategichorizon.net/",
-    "https://strategichorizon.net/"
+    "https://strategichorizon.net/",
+    "https://ai.strategichorizon.net/"
   ],
-  "performance_error": "<HttpError 403 when requesting https://searchconsole.googleapis.com/webmasters/v3/sites/https%3A%2F%2Fstrategichorizon.net%2F/searchAnalytics/query?alt=json returned \"User does not have sufficient permission for site 'https://strategichorizon.net/'. See also: https://support.google.com/webmasters/answer/2451999.\". Details: \"[{'message': \"User does not have sufficient permission for site 'https://strategichorizon.net/'. See also: https://support.google.com/webmasters/answer/2451999.\", 'domain': 'global', 'reason': 'forbidden'}]\">",
-  "sitemaps_error": "<HttpError 403 when requesting https://searchconsole.googleapis.com/webmasters/v3/sites/https%3A%2F%2Fstrategichorizon.net%2F/sitemaps?alt=json returned \"User does not have sufficient permission for site 'https://strategichorizon.net/'. See also: https://support.google.com/webmasters/answer/2451999.\". Details: \"[{'message': \"User does not have sufficient permission for site 'https://strategichorizon.net/'. See also: https://support.google.com/webmasters/answer/2451999.\", 'domain': 'global', 'reason': 'forbidden'}]\">",
+  "performance_error": "<HttpError 403 when requesting https://searchconsole.googleapis.com/webmasters/v3/sites/sc-domain%3Astrategichorizon.net/searchAnalytics/query?alt=json returned \"User does not have sufficient permission for site 'sc-domain:strategichorizon.net'. See also: https://support.google.com/webmasters/answer/2451999.\". Details: \"[{'message': \"User does not have sufficient permission for site 'sc-domain:strategichorizon.net'. See also: https://support.google.com/webmasters/answer/2451999.\", 'domain': 'global', 'reason': 'forbidden'}]\">",
+  "sitemaps_error": "<HttpError 403 when requesting https://searchconsole.googleapis.com/webmasters/v3/sites/sc-domain%3Astrategichorizon.net/sitemaps?alt=json returned \"User does not have sufficient permission for site 'sc-domain:strategichorizon.net'. See also: https://support.google.com/webmasters/answer/2451999.\". Details: \"[{'message': \"User does not have sufficient permission for site 'sc-domain:strategichorizon.net'. See also: https://support.google.com/webmasters/answer/2451999.\", 'domain': 'global', 'reason': 'forbidden'}]\">",
   "inspection_counts": {
-    "error": 48
+    "error": 49
   },
   "indexed_count": 0,
   "inspections": [
@@ -93,6 +93,10 @@
     },
     {
       "url": "https://strategichorizon.net/eavi",
+      "error": "<HttpError 403 when requesting https://searchconsole.googleapis.com/v1/urlInspection/index:inspect?alt=json returned \"You do not own this site, or the inspected URL is not part of this property.\". Details: \"You do not own this site, or the inspected URL is not part of this property.\">"
+    },
+    {
+      "url": "https://strategichorizon.net/enterprise-context",
       "error": "<HttpError 403 when requesting https://searchconsole.googleapis.com/v1/urlInspection/index:inspect?alt=json returned \"You do not own this site, or the inspected URL is not part of this property.\". Details: \"You do not own this site, or the inspected URL is not part of this property.\">"
     },
     {

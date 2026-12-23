@@ -1,9 +1,9 @@
-# SEO scan data, 2026-12-22
+# SEO scan data, 2026-12-23
 
 ## Crawl
-- Sitemap URLs: 48; pages crawled: 54
+- Sitemap URLs: 49; pages crawled: 55
 - Broken: ['https://strategichorizon.net/api/file']
-- Pages marked noindex (excluded from checks below): ['/ai-bizcase-builder', '/ai-model-insights', '/caio_100day_kanban', '/value-chain']
+- Pages marked noindex (excluded from checks below): ['/ai-bizcase-builder', '/ai-model-insights', '/caio100', '/caio_100day_kanban', '/value-chain']
 - Live pages missing from sitemap: ['https://strategichorizon.net/cxo-registration', 'https://strategichorizon.net/survey']
 - Thin raw HTML (<150 words): none
 - Pages without H1: none
@@ -15,10 +15,10 @@
 - llms.txt present: True
 
 ## Search Console
-- Property: https://strategichorizon.net/; period: 
+- Property: sc-domain:strategichorizon.net; period: 
 - Clicks: 0; impressions: 0
-- Indexed (of 48 inspected): 0
-- Coverage states: {'error': 48}
+- Indexed (of 49 inspected): 0
+- Coverage states: {'error': 49}
 - Sitemaps: []
 
 ### Quick wins (position 8 to 20)
