@@ -1,4 +1,4 @@
-# SEO scan data, 2026-12-23
+# SEO scan data, 2026-12-26
 
 ## Crawl
 - Sitemap URLs: 49; pages crawled: 55

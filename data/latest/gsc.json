@@ -1,8 +1,8 @@
 {
   "site": "sc-domain:strategichorizon.net",
   "visible_sites": [
-    "https://strategichorizon.net/",
-    "https://ai.strategichorizon.net/"
+    "https://ai.strategichorizon.net/",
+    "https://strategichorizon.net/"
   ],
   "performance_error": "<HttpError 403 when requesting https://searchconsole.googleapis.com/webmasters/v3/sites/sc-domain%3Astrategichorizon.net/searchAnalytics/query?alt=json returned \"User does not have sufficient permission for site 'sc-domain:strategichorizon.net'. See also: https://support.google.com/webmasters/answer/2451999.\". Details: \"[{'message': \"User does not have sufficient permission for site 'sc-domain:strategichorizon.net'. See also: https://support.google.com/webmasters/answer/2451999.\", 'domain': 'global', 'reason': 'forbidden'}]\">",
   "sitemaps_error": "<HttpError 403 when requesting https://searchconsole.googleapis.com/webmasters/v3/sites/sc-domain%3Astrategichorizon.net/sitemaps?alt=json returned \"User does not have sufficient permission for site 'sc-domain:strategichorizon.net'. See also: https://support.google.com/webmasters/answer/2451999.\". Details: \"[{'message': \"User does not have sufficient permission for site 'sc-domain:strategichorizon.net'. See also: https://support.google.com/webmasters/answer/2451999.\", 'domain': 'global', 'reason': 'forbidden'}]\">",
